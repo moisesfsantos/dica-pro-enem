@@ -1,0 +1,16 @@
+[
+  {
+    "id": "mat-01",
+    "area": "Matemática",
+    "titulo": "Funções e gráficos no ENEM",
+    "tipo": "apostila",
+    "arquivo": "materiais/matematica-funcoes.md"
+  },
+  {
+    "id": "mat-02",
+    "area": "Linguagens",
+    "titulo": "Coesão e repertório para Redação",
+    "tipo": "roteiro",
+    "arquivo": "materiais/redacao-coesao.md"
+  }
+]

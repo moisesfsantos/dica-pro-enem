@@ -1,0 +1,91 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.topo nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: #1e293b;
+}
+
+.topo a {
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.topo a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 980px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.grid-planos,
+.contato-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.card-plano,
+.checkout-box,
+.canais-diretos,
+form {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.card-plano.destaque {
+  border-color: #38bdf8;
+}
+
+.preco {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.preco span {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  border-radius: 6px;
+  padding: 0.65rem 0.8rem;
+}
+
+input,
+select,
+textarea {
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #475569;
+}
+
+button {
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+  border: 0;
+  font-weight: 600;
+}

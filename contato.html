@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato — Dica pro Enem</title>
+  <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+  <header class="topo">
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="planos.html">Planos</a>
+      <a href="contato.html" aria-current="page">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="contato">
+      <h1>Fale com o Dica pro Enem</h1>
+      <p>Dúvidas sobre pacotes, acesso aos materiais ou parcerias?</p>
+
+      <div class="contato-grid">
+        <form id="form-contato" action="https://formspree.io/f/SEU_ID_AQUI" method="POST">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required placeholder="Seu nome completo">
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="voce@exemplo.com">
+
+          <label for="assunto">Assunto</label>
+          <select id="assunto" name="assunto">
+            <option value="planos">Dúvida sobre pacotes e pagamento</option>
+            <option value="suporte">Acesso às apostilas / materiais</option>
+            <option value="parceria">Parcerias e escolas</option>
+          </select>
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreva sua mensagem..."></textarea>
+
+          <button type="submit">Enviar mensagem</button>
+          <p id="status-contato" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="canais-diretos">
+          <h2>Canais diretos</h2>
+          <p><strong>E-mail:</strong> contato@dicaproenem.com.br</p>
+          <p><strong>Atendimento:</strong> Seg. a Sex., 8h às 18h</p>
+          <a
+            href="https://wa.me/5581999999999?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20os%20pacotes%20do%20Dica%20pro%20Enem."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Chamar no WhatsApp
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/checkout.js" defer></script>
+</body>
+</html>

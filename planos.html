@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos e Pagamento — Dica pro Enem</title>
+  <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+  <header class="topo">
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="planos.html" aria-current="page">Planos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="planos">
+      <h1>Pacotes e Pagamento</h1>
+      <p>Escolha o plano para acessar apostilas, roteiros de vídeo e materiais do Dica pro Enem.</p>
+
+      <div class="grid-planos">
+        <article class="card-plano">
+          <h2>Essencial</h2>
+          <p class="preco">R$ 29,90<span>/mês</span></p>
+          <ul>
+            <li>Apostilas em PDF por área</li>
+            <li>Catálogo em <code>materiais.json</code></li>
+            <li>Resumos semanais</li>
+          </ul>
+          <button type="button" class="btn-assinar" data-plano="Essencial" data-valor="29.90">
+            Assinar Essencial
+          </button>
+        </article>
+
+        <article class="card-plano destaque">
+          <h2>Intensivo ENEM</h2>
+          <p class="preco">R$ 59,90<span>/mês</span></p>
+          <ul>
+            <li>Tudo do Essencial</li>
+            <li>Roteiros de vídeo e mapas mentais</li>
+            <li>2 redações comentadas por mês</li>
+          </ul>
+          <button type="button" class="btn-assinar" data-plano="Intensivo ENEM" data-valor="59.90">
+            Assinar Intensivo
+          </button>
+        </article>
+
+        <article class="card-plano">
+          <h2>Mentoria / Turma</h2>
+          <p class="preco">R$ 119,90<span>/mês</span></p>
+          <ul>
+            <li>Tudo do Intensivo ENEM</li>
+            <li>Plantão de dúvidas prioritário</li>
+            <li>Acompanhamento de cronograma</li>
+          </ul>
+          <button type="button" class="btn-assinar" data-plano="Mentoria" data-valor="119.90">
+            Assinar Mentoria
+          </button>
+        </article>
+      </div>
+
+      <section id="checkout-box" class="checkout-box" hidden>
+        <h2>Finalizar assinatura: <span id="plano-selecionado"></span></h2>
+        <p>Valor: <strong id="valor-selecionado"></strong></p>
+
+        <fieldset>
+          <legend>Forma de pagamento</legend>
+          <label><input type="radio" name="metodo" value="pix" checked> Pix (liberação imediata)</label>
+          <label><input type="radio" name="metodo" value="cartao"> Cartão de crédito</label>
+          <label><input type="radio" name="metodo" value="boleto"> Boleto bancário</label>
+        </fieldset>
+
+        <div id="area-pix" class="info-pagamento">
+          <p>Chave Pix (substitua pela sua): <code>financeiro@dicaproenem.com.br</code></p>
+        </div>
+
+        <button type="button" id="confirmar-pagamento">Gerar cobrança / Continuar</button>
+        <p id="status-checkout" role="status" aria-live="polite"></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="scripts/checkout.js" defer></script>
+</body>
+</html>
