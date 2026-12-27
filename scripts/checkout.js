@@ -25,12 +25,38 @@
       });
     });
 
-    confirmarBtn?.addEventListener("click", () => {
-      const metodo = document.querySelector('input[name="metodo"]:checked')?.value || "pix";
-      if (statusCheckout) {
-        statusCheckout.textContent = `Pedido iniciado para "${planoEl.textContent}" via ${metodo.toUpperCase()}. Conecte aqui o link do seu gateway.`;
-      }
-    });
+    const LINKS_CHECKOUT = {
+  mensal: "https://SEU-LINK-DO-GATEWAY/mensal",
+  trimestral: "https://SEU-LINK-DO-GATEWAY/trimestral",
+  anual: "https://SEU-LINK-DO-GATEWAY/anual",
+};
+
+confirmarBtn?.addEventListener("click", () => {
+  const metodo =
+    document.querySelector('input[name="metodo"]:checked')?.value || "pix";
+  const planoTexto = (planoEl?.textContent || "Plano").trim();
+  const chavePlano = planoTexto.toLowerCase();
+
+  const urlBase =
+    LINKS_CHECKOUT[chavePlano] ||
+    Object.entries(LINKS_CHECKOUT).find(([k]) => chavePlano.includes(k))?.[1];
+
+  if (!urlBase || urlBase.includes("SEU-LINK-DO-GATEWAY")) {
+    if (statusCheckout) {
+      statusCheckout.textContent = `Pedido iniciado para "${planoTexto}" via ${metodo.toUpperCase()}. Configure o link real em LINKS_CHECKOUT.`;
+    }
+    return;
+  }
+
+  const url = new URL(urlBase);
+  url.searchParams.set("metodo", metodo);
+
+  if (statusCheckout) {
+    statusCheckout.textContent = `Redirecionando para o pagamento de "${planoTexto}" (${metodo.toUpperCase()})...`;
+  }
+
+  window.location.assign(url.toString());
+});
   }
 
   const formContato = document.getElementById("form-contato");
