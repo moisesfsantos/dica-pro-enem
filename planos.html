@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos e Pagamento — Dica pro Enem</title>
+  <link rel="stylesheet" href="estilos/site.css">
+</head>
+<body>
+  <header class="topo">
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="planos.html" aria-current="page">Planos</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="planos">
+      <h1>Pacotes e Pagamento</h1>
+      <p>Escolha o plano para acessar apostilas, roteiros de vídeo e materiais do Dica pro Enem.</p>
+
+      <div class="grid-planos">
+          <article class="card-plano">
+  <h2>Redação</h2>
+  <p class="preco">R$ 37,00<span>pagamento único</span></p>
+  <ul>
+    <li>Apostila completa de Redação em PDF</li>
+    <li>Vídeos curtos e diretos ao ponto</li>
+    <li>Modelos e checklist de nota 1000</li>
+  </ul>
+  <button type="button" class="btn-assinar" data-plano="Essencial" data-valor="37.00">
+    Garantir Redação
+  </button>
+</article>
+
+<article class="card-plano destaque">
+  <h2>Trio de Ouro</h2>
+  <p class="preco">R$ 67,00<span>pagamento único</span></p>
+  <ul>
+    <li>Redação + Português + Matemática</li>
+    <li>Apostilas em PDF das 3 matérias</li>
+    <li>Vídeos curtos e mapas mentais</li>
+  </ul>
+  <button type="button" class="btn-assinar" data-plano="Intensivo ENEM" data-valor="67.00">
+    Garantir Trio de Ouro
+  </button>
+</article>
+
+<article class="card-plano">
+  <h2>Completo (Todas as Matérias)</h2>
+  <p class="preco">R$ 147,00<span>pagamento único</span></p>
+  <ul>
+    <li>Todas as matérias do ENEM</li>
+    <li>Todas as apostilas em PDF</li>
+    <li>Todos os vídeos e atualizações</li>
+  </ul>
+  <button type="button" class="btn-assinar" data-plano="Mentoria" data-valor="147.00">
+    Garantir Acesso Completo
+  </button>
+</article>
+      </div>
+
+      <section id="checkout-box" class="checkout-box" hidden>
+        <h2>Finalizar assinatura: <span id="plano-selecionado"></span></h2>
+        <p>Valor: <strong id="valor-selecionado"></strong></p>
+
+        <fieldset>
+          <legend>Forma de pagamento</legend>
+          <label><input type="radio" name="metodo" value="pix" checked> Pix (liberação imediata)</label>
+          <label><input type="radio" name="metodo" value="cartao"> Cartão de crédito</label>
+          <label><input type="radio" name="metodo" value="boleto"> Boleto bancário</label>
+        </fieldset>
+
+        <div id="area-pix" class="info-pagamento">
+          <p>Chave Pix (substitua pela sua): <code>financeiro@dicaproenem.com.br</code></p>
+        </div>
+
+        <button type="button" id="confirmar-pagamento">Gerar cobrança / Continuar</button>
+        <p id="status-checkout" role="status" aria-live="polite"></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="scripts/checkout.js" defer></script>
+</body>
+</html>

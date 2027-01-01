@@ -1,0 +1,88 @@
+# Dominando as Classes de Palavras: A Base da Morfossintaxe no ENEM
+
+Bem-vindo ao seu material definitivo de estudo da marca **Dica pro Enem**. 
+
+No Exame Nacional do Ensino Médio, a Gramática não é cobrada de forma decorativa ou isolada. O INEP (órgão responsável pela prova) exige que você compreenda como as palavras se organizam para construir sentidos dentro dos textos. As **Classes de Palavras** (ou classes gramaticais) são a chave para decodificar essa construção.
+
+Estudar as classes de palavras sob a ótica do ENEM significa entender a **Morfossintaxe**: a forma da palavra (Morfologia) integrada à função que ela exerce no texto e ao sentido que ela produz (Sintaxe e Semântica).
+
+---
+
+## CONCEITOS CHAVE
+
+As 10 classes de palavras da língua portuguesa dividem-se em dois grandes grupos: as **Variáveis** (que se flexionam em gênero, número, grau, pessoa, tempo ou modo) e as **Invariáveis** (que não mudam sua forma).
+
+### 1. Classes Variáveis (A Estrutura e a Dinâmica)
+
+*   **Substantivo:** É a classe que nomeia os seres, objetos, fenômenos, sentimentos e ações. No ENEM, o substantivo é o núcleo dos argumentos. A escolha de um determinado substantivo pode revelar posicionamento ideológico ou tom do texto (ex: chamar uma manifestação de "ato" ou de "vandalismo").
+*   **Adjetivo:** Atribui características, qualidades ou estados aos substantivos. Na prova, os adjetivos são fundamentais para identificar a subjetividade do autor. Adjetivos expressam juízo de valor (opinião).
+*   **Artigo:** Antecede o substantivo para determiná-lo (definido: *o, a, os, as*) ou indeterminado (*um, uma, uns, umas*). A troca de um artigo definido por um indeterminado altera completamente a abrangência da informação no texto.
+*   **Pronome:** Acompanha ou substitui o substantivo. Esta é **uma das classes mais importantes para o ENEM**. Os pronomes garantem a coesão anafórica (retomada) e catafórica (antecipação), evitando repetições desnecessárias na leitura e na escrita.
+*   **Numeral:** Indica quantidade exata, ordem, fração ou multiplicação. Em textos jornalísticos e gráficos do ENEM, os numerais sustentam a veracidade dos dados apresentados.
+*   **Verbo:** A classe mais complexa da língua. Indica ação, estado, fenômeno da natureza ou processo. No ENEM, o tempo e o modo verbal marcam a intenção do enunciador (ex: o uso do imperativo em textos publicitários ou o uso do futuro do pretérito para indicar hipótese).
+
+### 2. Classes Invariáveis ( Os Conectores e Modificadores)
+
+*   **Advérbio:** Modifica o sentido de um verbo, de um adjetivo ou de outro advérbio, indicando circunstâncias (tempo, lugar, modo, intensidade, negação, dúvida). Advérbios atuam como **modalizadores discursivos**, revelando a atitude do autor em relação ao que diz (ex: "Infelizmente, o projeto foi cancelado" — *infelizmente* evidencia o olhar do autor).
+*   **Preposição:** Liga dois termos, estabelecendo uma relação de subordinação e sentido entre eles (posse, matéria, destino, causa).
+*   **Conjunção:** Conecta orações ou termos de mesma função sintática. **Essencial para a prova de Linguagens e para a Redação.** As conjunções estabelecem relações lógicas de causa, consequência, oposição, condição, adição, entre outras.
+*   **Interjeição:** Exprime emoções, sensações e estados de espírito. Muito comum em tirinhas, charges e textos literários cobrados na prova.
+
+### O Fenômeno da Derivação Imprópria (Conversão)
+
+Uma palavra não pertence eternamente a uma única classe. O contexto dita a classe gramatical. Quando uma palavra muda de classe sem alterar sua forma original, ocorre a **Derivação Imprópria**. 
+*Exemplo:* A palavra "não" é um advérbio. Porém, na frase "Recebi um **não** como resposta", a presença do artigo "um" transformou a palavra "não" em um **substantivo**.
+
+---
+
+## EXEMPLOS PRÁTICOS APLICADOS AO ENEM
+
+### Exemplo 1: O papel do Adjetivo na Opinião do Autor
+Observe a diferença entre as duas frases abaixo em uma questão de análise de texto:
+*   *Texto A:* "O governo aprovou a **medida necessária**."
+*   *Texto B:* "O governo aprovou a **medida polêmica**."
+
+**Análise:** A alteração do adjetivo de "necessária" para "polêmica" altera completamente a postura ideológica do texto. O ENEM exige que você perceba que adjetivos não são meros enfeites, mas marcas de opinião.
+
+### Exemplo 2: Conjunções e a Lógica Argumentativa
+Considere as proposições:
+1. "Estudou muito."
+2. "Não passou no exame."
+
+*   Se usarmos a conjunção **mas** (adversativa): "Estudou muito, **mas** não passou." (O foco recai sobre o fato de não ter passado).
+*   Se usarmos a conjunção **embora** (concessiva): "**Embora** tenha estudado muito, não passou." (Reconhece-se o esforço, mantendo a quebra de expectativa).
+
+**Análise:** O ENEM cobra a habilidade de reconhecer se a relação entre os fatos é de oposição, concessão ou causa, avaliando o impacto da escolha da conjunção na construção do sentido.
+
+---
+
+## DICA DE OURO DO INEP
+
+> **A Regra de Ouro:** O INEP não quer saber se você decorou a lista das conjunções subordinativas adverbiais concessivas. O INEP quer saber se você percebe a **relação semântica** que a palavra estabelece no texto.
+
+Quando resolver questões sobre classes de palavras:
+1. **Nunca analise a palavra isolada.** Olhe sempre para os termos ao redor (o contexto).
+2. Se a questão grifar um advérbio ou conjunção, substitua-o por outro de valor equivalente para verificar se o sentido original se mantém.
+3. Fique atento aos **modalizadores**: advérbios como *certamente, lamentavelmente, possivelmente* costumam ser o caminho direto para encontrar o gabarito sobre a intenção do autor.
+
+---
+
+## APLICAÇÃO PRÁTICA NA PROVA E NA REDAÇÃO
+
+### Na Prova Objetiva de Linguagens
+Nas questões da prova de Linguagens, as classes de palavras são testadas em:
+*   **Análise de Recursos Expressivos:** Como o autor usa verbos no imperativo para persuadir o leitor em campanhas publicitárias.
+*   **Efeitos de Sentido em Poemas e Crônicas:** O uso excessivo de substantivos para criar uma sensação de estagnação, ou a profusão de verbos de ação para gerar dinamismo.
+*   **Variação Linguística:** A alternância do uso de pronomes (ex: *tu/você*, *a gente/nós*) conforme a região, o nível de formalidade e o suporte do texto.
+
+### Na Redação Nota 1000
+
+As classes de palavras afetam diretamente as Competências 1 e 4 da grade de correção da Redação do ENEM:
+
+1. **Competência 4 (Mecanismos Linguísticos / Coesão):**
+   * **Uso estratégico dos Pronomes:** Utilize pronomes relativos (*cujo, que, o qual*) e demonstrativos (*esse, este, aquele*) para retomar ideias e evitar repetições de substantivos.
+   * **Uso das Conjunções:** Garanta a presença de operadores argumentativos (conjunções como *portanto, contudo, ademais, visto que*) no início dos parágrafos e entre as orações. A falta ou o uso inadequado de uma conjunção compromete toda a coerência do seu texto.
+
+2. **Competência 1 (Norma Culta):**
+   * **Precisão Vocabular:** Substitua verbos genéricos (como *fazer, ter, dar*) por verbos de maior precisão semântica (como *promover, possuir, conceder*).
+   * **Adverbialização Adequada:** Utilize advérbios para matizar seus argumentos de forma elegante (ex: *"A problemática persiste **acentuadamente** no tecido social brasileiro"*).
