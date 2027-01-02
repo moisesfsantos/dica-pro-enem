@@ -74,14 +74,7 @@ const urlBase =
 
   formContato?.addEventListener("submit", async (event) => {
     const action = formContato.getAttribute("action") || "";
-    if (action.includes("https://formspree.io/f/xeakdqzb")) {
-      event.preventDefault();
-      if (statusContato) {
-        statusContato.textContent = "Configure o ID do Formspree (ou seu endpoint) no atributo action do formulário.";
-      }
-      return;
-    }
-
+    
     event.preventDefault();
     const dados = new FormData(formContato);
     try {
@@ -105,7 +98,7 @@ const urlBase =
     const WHATSAPP_NUMERO = "5581973200379";
 
 function criarLinkWhatsApp(mensagem) {
-  return `https://wa.me/${5581973334228}?text=${encodeURIComponent(mensagem)}`;
+  return `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensagem)}`;
 }
   });
 })();
